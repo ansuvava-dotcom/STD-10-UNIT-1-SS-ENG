@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Humanism - STD 10 Social Science Unit 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Quicksand:wght@400;500;600;700&family=Anek+Malayalam:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--primary:#8B2E2E;--secondary:#C62828;--accent:#FFC107;--blue:#1565C0;--purple:#6A1B9A;--teal:#00695C;--gold:#C9A227;--shadow:0 8px 20px rgba(0,0,0,.15);--radius:20px}
+*{box-sizing:border-box;user-select:none;-webkit-user-select:none;margin:0;padding:0}
+textarea,input,.selectable{user-select:text;-webkit-user-select:text}
+body{background:linear-gradient(180deg,#FBE9E7 0%,#FFF8E1 38%,#EFEBE9 70%);min-height:100vh;overflow-x:hidden;color:#263238;font-family:'Quicksand','Segoe UI',sans-serif}
+h1,h2,h3{font-family:'Baloo 2',cursive}
+.ml{font-family:'Anek Malayalam',sans-serif;font-weight:600}
+#app{position:relative;z-index:1;max-width:1050px;margin:0 auto;min-height:100vh;display:flex;flex-direction:column;padding:15px}
+header{background:rgba(255,255,255,.97);padding:12px 20px;border-radius:var(--radius);box-shadow:var(--shadow);display:flex;justify-content:space-between;align-items:center;margin-bottom:15px;flex-wrap:wrap;gap:10px}
+.logo-area{display:flex;align-items:center;gap:10px;cursor:pointer}
+.logo-area h1{font-size:1.15rem;color:var(--primary);font-weight:800}
+.logo-area .sub{font-size:.82rem;color:#5D4037}
+.logo-area span{font-size:.75rem;background:var(--accent);color:#333;padding:3px 10px;border-radius:12px;font-weight:bold}
+.stats-bar{display:flex;align-items:center;gap:15px;background:#FFF9C4;padding:8px 16px;border-radius:30px;border:2px solid #FBC02D;font-weight:bold;font-size:1.05rem}
+.stat-item{display:flex;align-items:center;gap:5px}
+.controls{display:flex;gap:8px}
+.icon-btn{background:#fff;border:2px solid #E0E0E0;width:40px;height:40px;border-radius:50%;display:flex;justify-content:center;align-items:center;font-size:1.1rem;cursor:pointer;box-shadow:0 3px 6px rgba(0,0,0,.1)}
+.icon-btn:hover{transform:scale(1.08)}
+.progress-container{width:100%;background:rgba(255,255,255,.6);height:10px;border-radius:10px;overflow:hidden;margin-bottom:15px;box-shadow:inset 0 2px 4px rgba(0,0,0,.1)}
+.progress-bar{height:100%;width:0%;background:linear-gradient(90deg,#C62828,#FF8A65);transition:width .4s ease}
+.screen{display:none;flex-direction:column;align-items:center;width:100%;flex:1;animation:fadeIn .3s ease-in-out}
+.screen.active{display:flex}
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.home-card{background:rgba(255,255,255,.95);border-radius:25px;padding:28px 20px;text-align:center;box-shadow:var(--shadow);width:100%;max-width:760px;margin:auto;border:4px solid #fff}
+.main-title{color:#8B2E2E;font-size:1.75rem;margin-bottom:4px}
+.sub-title{color:#BF360C;font-size:1.12rem;margin-bottom:8px;font-weight:700}
+.author-tag{background:#FCE4EC;color:#880E4F;display:inline-block;padding:4px 16px;border-radius:20px;font-size:.88rem;margin-bottom:18px;font-weight:bold}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;width:100%}
+.btn-menu{padding:16px 16px;border:none;border-radius:20px;font-size:.98rem;font-weight:bold;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 6px 0 rgba(0,0,0,.2);text-shadow:1px 1px 2px rgba(0,0,0,.3);transition:all .2s;font-family:'Baloo 2',cursive}
+.btn-menu:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(0,0,0,.2)}
+.b1{background:linear-gradient(135deg,#C62828,#8E0000)}.b2{background:linear-gradient(135deg,#EF6C00,#E65100)}
+.b3{background:linear-gradient(135deg,#1565C0,#0D47A1)}.b4{background:linear-gradient(135deg,#6A1B9A,#4A148C)}
+.b5{background:linear-gradient(135deg,#00695C,#004D40)}.b6{background:linear-gradient(135deg,#F9A825,#F57F17)}
+.b7{background:linear-gradient(135deg,#5D4037,#3E2723)}.b8{background:linear-gradient(135deg,#607D8B,#455A64)}
+.b9{background:linear-gradient(135deg,#3949AB,#1A237E)}.b10{background:linear-gradient(135deg,#AD1457,#880E4F);border:2px solid #F48FB1}
+.b11{background:linear-gradient(135deg,#8D6E63,#4E342E)}.b13{background:linear-gradient(135deg,#00897B,#00695C)}
+.section-header{width:100%;display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;background:#fff;padding:12px 18px;border-radius:15px;box-shadow:var(--shadow);flex-wrap:wrap;gap:10px}
+.section-title{font-size:1.08rem;color:var(--primary);font-weight:800;display:flex;align-items:center;gap:8px;font-family:'Baloo 2',cursive}
+.back-btn{background:linear-gradient(135deg,#607D8B,#546E7A);color:#fff;border:none;padding:8px 20px;border-radius:20px;font-weight:bold;cursor:pointer}
+.content-box{background:rgba(255,255,255,.97);border-radius:22px;padding:22px;box-shadow:var(--shadow);width:100%;max-width:880px;margin:0 auto 20px;border:3px solid #fff}
+.cards-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:16px;width:100%;padding-bottom:16px}
+.word-card{background:#fff;border-radius:20px;padding:14px;text-align:center;box-shadow:var(--shadow);border:3px solid #fff;transition:all .3s;cursor:pointer;display:flex;flex-direction:column;align-items:center}
+.word-card:hover{transform:translateY(-6px);border-color:var(--accent)}
+.card-emoji{font-size:2.6rem;margin-bottom:6px}
+.word-eng{font-size:1.02rem;margin-bottom:4px;font-weight:800;color:#8B2E2E;font-family:'Baloo 2',cursive}
+.word-meaning{font-size:.95rem;color:#333;margin-bottom:8px;line-height:1.5}
+.replay-btn{background:#E8EAF6;color:#3F51B5;border:none;padding:5px 12px;border-radius:15px;font-size:.82rem;font-weight:bold;cursor:pointer}
+.story-title-wrap{text-align:center;width:100%;margin-bottom:14px}
+.story-title{text-align:center;font-size:1.28rem;margin-bottom:12px;background:linear-gradient(90deg,#FFCCBC,#EF9A9A);display:inline-block;padding:8px 24px;border-radius:30px;color:#6A1B1B!important;font-family:'Baloo 2',cursive}
+.story-para{background:#FFEBEE;border-left:5px solid var(--primary);padding:12px 16px;border-radius:14px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.story-para p{font-size:1.05rem;line-height:1.8;flex:1;min-width:220px}
+.story-para.reading{background:#FFF8E1;border-left-color:#FF8F00;box-shadow:0 0 0 2px #FFE082}
+.word-hl{background:#FFECB3;border-radius:4px;padding:0 2px}
+.mini-play{background:var(--blue);color:#fff;border:none;width:42px;height:42px;border-radius:50%;cursor:pointer;font-size:1.05rem;flex-shrink:0}
+.read-all-btn{background:linear-gradient(135deg,#C62828,#8B2E2E);color:#fff;border:none;padding:12px 28px;border-radius:25px;font-size:1.02rem;font-weight:bold;cursor:pointer;margin-bottom:16px;box-shadow:0 4px 10px rgba(198,40,40,.4);font-family:'Baloo 2',cursive}
+.activity-block{background:#FFF8E1;border:2px solid #FFE082;border-radius:18px;padding:18px;margin-bottom:18px;width:100%}
+.activity-heading{color:#BF360C;font-size:1.1rem;margin-bottom:10px;font-weight:800;font-family:'Baloo 2',cursive}
+.activity-sub{font-size:1.02rem;color:#455A64;margin-bottom:10px;line-height:1.65}
+.check-btn{background:var(--primary);color:#fff;border:none;padding:8px 22px;border-radius:20px;font-weight:bold;cursor:pointer;margin-top:8px;font-family:'Baloo 2',cursive}
+.model-answer-box{background:#F3E5F5;border:2px solid #CE93D8;border-radius:14px;padding:14px 16px;margin-top:10px;font-size:1.0rem;line-height:1.75;display:none}
+.reveal-model-btn{background:var(--purple);color:#fff;border:none;padding:8px 18px;border-radius:18px;font-size:.88rem;cursor:pointer;margin-top:6px;font-family:'Baloo 2',cursive;font-weight:bold}
+.diary-area{width:100%;min-height:88px;border:2px dashed #90A4AE;border-radius:12px;padding:10px 14px;font-size:1rem;font-family:'Quicksand',sans-serif;margin-bottom:10px;resize:vertical;user-select:text;-webkit-user-select:text}
+.options-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;width:100%;max-width:500px}
+.option-btn{background:#fff;border:3px solid #EF9A9A;padding:12px;border-radius:18px;font-size:1.0rem;font-weight:bold;color:#8B2E2E!important;cursor:pointer;box-shadow:0 4px 0 #E57373;text-align:center}
+.option-btn:hover{background:#FFEBEE}
+.option-btn.correct{background:#C8E6C9!important;border-color:#4CAF50!important;color:#2E7D32!important;box-shadow:0 4px 0 #388E3C!important}
+.option-btn.wrong{background:#FFCDD2!important;border-color:#F44336!important;color:#C62828!important;box-shadow:0 4px 0 #D32F2F!important}
+.quiz-q{background:#fff;border-radius:16px;padding:14px 18px;margin-bottom:14px;box-shadow:0 3px 10px rgba(0,0,0,.08);border-left:5px solid var(--blue)}
+.quiz-q .qtext{font-size:1.05rem;margin-bottom:10px;font-weight:bold;line-height:1.5}
+.quiz-opts{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.quiz-opt{background:#F5F5F5;border:2px solid #E0E0E0;border-radius:12px;padding:10px;cursor:pointer;text-align:center;font-size:.98rem}
+.quiz-opt.picked{border-color:var(--blue);background:#E3F2FD}
+.quiz-opt.correct-ans{border-color:#4CAF50;background:#C8E6C9}
+.quiz-opt.wrong-ans{border-color:#F44336;background:#FFCDD2}
+.submit-quiz-btn{background:linear-gradient(135deg,#C62828,#8B2E2E);color:#fff;border:none;padding:14px 36px;border-radius:25px;font-size:1.08rem;font-weight:bold;cursor:pointer;margin-top:10px;box-shadow:0 4px 10px rgba(198,40,40,.4);font-family:'Baloo 2',cursive}
+.quiz-score-box{background:#FFF9C4;border:2px solid #FBC02D;border-radius:18px;padding:16px;text-align:center;font-size:1.15rem;font-weight:bold;margin-bottom:16px}
+table.vocab-table,table.data-table{width:100%;border-collapse:collapse;margin:10px 0}
+.vocab-table th,.data-table th{background:var(--primary);color:#fff;padding:9px;font-size:.92rem}
+.vocab-table td,.data-table td{padding:9px;border-bottom:1px solid #eee;font-size:.95rem;text-align:center}
+.data-table td{text-align:left}
+.vocab-table tr:nth-child(even),.data-table tr:nth-child(even){background:#FAFAFA}
+.note-box{background:#FFF3E0;border:2px dashed #FFB74D;border-radius:14px;padding:12px 14px;margin:10px 0;font-size:.98rem;line-height:1.6}
+.def-box{background:linear-gradient(135deg,#FFEBEE,#FFCDD2);border-radius:16px;padding:14px 16px;margin:12px 0;border:2px solid #EF9A9A}
+.def-box h3{color:#6A1B1B;margin-bottom:6px;font-size:1.05rem}
+.info-box{background:#E3F2FD;border-radius:14px;padding:12px 14px;margin:10px 0;border-left:5px solid #1565C0}
+.exp-box{background:#FCE4EC;border:2px solid #F48FB1;border-radius:16px;padding:14px;margin:12px 0}
+.exp-box h3{color:#AD1457;margin-bottom:8px}
+.modal-overlay{position:fixed;top:0;left:0;width:100vw;height:100vh;background:rgba(0,0,0,.7);z-index:100;display:none;justify-content:center;align-items:center;padding:20px}
+.modal-overlay.active{display:flex}
+.reward-card{background:#fff;border-radius:30px;padding:28px;text-align:center;max-width:460px;width:100%;box-shadow:0 20px 40px rgba(0,0,0,.3);border:5px solid #FFD54F}
+.reward-icon{font-size:3.4rem;margin-bottom:8px}
+.reward-title{color:#8B2E2E;font-size:1.7rem;margin-bottom:6px;font-family:'Baloo 2',cursive}
+.reward-subtitle{color:#E65100;font-size:1.05rem;margin-bottom:16px}
+.primary-action-btn{background:linear-gradient(135deg,#C62828,#8B2E2E);color:#fff;border:none;padding:12px 26px;border-radius:25px;font-size:1.02rem;font-weight:bold;cursor:pointer;font-family:'Baloo 2',cursive}
+.instructions-list{text-align:left;line-height:1.85;font-size:1rem;background:#F5F5F5;padding:18px;border-radius:15px;width:100%}
+.instructions-list li{margin-bottom:8px}
+.sound-banner{display:none;width:100%;background:#FFF3E0;border:2px solid #FF9800;border-radius:16px;padding:10px 14px;margin-bottom:12px;text-align:center;font-weight:700;cursor:pointer;color:#E65100}
+.sound-banner.show{display:block}
+.sound-banner.on{background:#E8F5E9;border-color:#4CAF50;color:#2E7D32}
+.match-wrap{display:grid;grid-template-columns:1fr 1fr;gap:14px;width:100%;margin-top:8px}
+.match-col{display:flex;flex-direction:column;gap:8px}
+.match-col-title{font-weight:800;color:#5D4037;margin-bottom:4px;font-family:'Baloo 2',cursive}
+.match-item{background:#fff;border:3px solid #BCAAA4;padding:11px 12px;border-radius:14px;cursor:pointer;font-weight:700;text-align:left;font-family:'Quicksand',sans-serif;color:#3E2723;line-height:1.4}
+.match-item:hover{border-color:#FF8A65;background:#FFF3E0}
+.match-item.selected{border-color:#1565C0;background:#E3F2FD;box-shadow:0 0 0 2px #90CAF9}
+.match-item.paired{border-color:#7B1FA2;background:#E1BEE7}
+.match-item.paired-ok{border-color:#2E7D32;background:#C8E6C9}
+.match-item.paired-bad{border-color:#C62828;background:#FFCDD2}
+.match-status{margin-top:10px;font-weight:800;color:#5D4037}
+@media (max-width:600px){.match-wrap{grid-template-columns:1fr}}
+.tl{display:flex;flex-direction:column;gap:8px;margin:10px 0}
+.tl-item{background:#fff;border-left:6px solid #C9A227;padding:10px 12px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.tl-item b{color:#8B2E2E}
+.figure-strip{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:10px 0}
+.figure-card{background:#fff;border:2px solid #EF9A9A;border-radius:14px;padding:12px;text-align:center;min-width:130px;flex:1}
+.figure-card .big{font-size:2.1rem}
+.figure-card .cap{font-size:.85rem;font-weight:700;color:#8B2E2E;margin-top:4px}
+.figure-card .role{font-size:.78rem;color:#546E7A;margin-top:2px}
+@media print{
+header,.progress-container,.section-header,.controls,.btn-menu,.home-card .menu-grid,.reveal-model-btn,.check-btn,.submit-quiz-btn,.replay-btn,.mini-play,.read-all-btn,.no-print,.sound-banner{display:none!important}
+body{background:#fff!important}
+.content-box{box-shadow:none;border:none;max-width:100%!important;padding:0!important}
+.model-answer-box{display:block!important}
+}
+@media (max-width:600px){.main-title{font-size:1.32rem}.sub-title{font-size:.95rem}.options-grid,.quiz-opts{grid-template-columns:1fr}.logo-area h1{font-size:1rem}}
+</style>
+</head>
+<body>
+<div id="app">
+<header>
+<div class="logo-area" onclick="showScreen('homeScreen')"><div style="font-size:1.7rem">🎨</div><div><h1>Humanism</h1><span>STD 10 · SOCIAL SCIENCE UNIT 1</span><div class="sub">Class 10 • Social Science I • English Medium</div></div></div>
+<div class="stats-bar"><div class="stat-item">⭐ <span id="valScore">0</span></div><div class="stat-item">❤️ <span id="valLives">5</span></div><div class="stat-item">🏆 <span id="valStars">0</span></div></div>
+<div class="controls">
+<button class="icon-btn" id="btnAudioToggle" onclick="toggleAudio()" title="Sound">🔊</button>
+<button class="icon-btn" onclick="printPage()" title="Print">🖨️</button>
+<button class="icon-btn" onclick="downloadPage()" title="Download">⬇️</button>
+<button class="icon-btn" onclick="toggleFullscreen()" title="Full Screen">⛶</button>
+<button class="icon-btn" onclick="showScreen('homeScreen')" title="Home">🏠</button>
+</div>
+</header>
+<div class="progress-container"><div class="progress-bar" id="progressBar"></div></div>
+<div class="sound-banner" id="soundBanner" onclick="unlockAudioEngine()">🔊 Tap here once to enable lesson sound inside the app</div>
+
+<div id="homeScreen" class="screen active">
+<div class="home-card">
+<h1 class="main-title">🎨 Humanism</h1>
+<h2 class="sub-title">UNIT 1 · The Renaissance in Europe</h2>
+<div class="author-tag">Class 10 Social Science I · English Medium · Interactive Lesson</div>
+<div class="menu-grid">
+<button class="btn-menu b1" onclick="showScreen('readScreen')">📖 Read Lesson</button>
+<button class="btn-menu b7" onclick="showScreen('vocabScreen')">📚 Key Terms / Glossary</button>
+<button class="btn-menu b6" onclick="showScreen('activityScreen')">📝 Activities &amp; Tasks</button>
+<button class="btn-menu b13" onclick="showScreen('galleryScreen')">🖼️ Renaissance Masters</button>
+<button class="btn-menu b3" onclick="openMatch('families')">🏛️ Match: Families &amp; Cities</button>
+<button class="btn-menu b15" onclick="openMatch('authors')">✍️ Match: Author &amp; Work</button>
+<button class="btn-menu b4" onclick="startQuiz()">❓ Chapter Quiz</button>
+<button class="btn-menu b9" onclick="showScreen('timelineScreen')">⏳ Timeline</button>
+<button class="btn-menu b11" onclick="showScreen('diaryScreen')">📔 Reflection Notebook</button>
+<button class="btn-menu b2" onclick="showScreen('extendedScreen')">🧩 Extended Activities</button>
+<button class="btn-menu b5" onclick="showScreen('assessScreen')">✅ Let's Assess</button>
+<button class="btn-menu b8" onclick="showScreen('instructionsScreen')">ℹ️ Instructions</button>
+</div>
+</div>
+</div>
+
+<div id="readScreen" class="screen">
+<div class="section-header"><div class="section-title">📖 Read Lesson — Humanism</div><button class="back-btn" onclick="showScreen('homeScreen')">Back</button></div>
+<div class="content-box" id="readBody"></div>
+</div>
+
+<div id="vocabScreen" class="screen">
+<div class="section-header"><div class="section-title">📚 Key Terms / Glossary</div><button class="back-btn" onclick="showScreen('homeScreen')">Back</button></div>
+<div class="content-box"><div class="cards-grid" id="vocabGrid"></div></div>
+</div>
+
+<div id="activityScreen" class="screen">
+<div class="section-header"><div class="section-title">📝 Activities &amp; Tasks</div><button class="back-btn" onclick="showScreen('homeScreen')">Back</button></div>
+<div class="content-box" id="activityBody"></div>
+</div>
+
+<div id="galleryScreen" class="screen">
+<div class="section-header"><div class="section-title">🖼️ Renaissance Masters</div><button class="back-btn" onclick="showScreen('homeScreen')">Back</button></div>
+<div class="content-box" id="galleryBody"></div>
+</div>
+
+<div id="matchScreen" class="screen">
+<div class="section-header"><div class="section-title" id="matchTitle">Match the Pairs</div><button class="back-btn" onclick="showScreen('homeScreen')">Back</button></div>
+<div class="content-box" id="matchBody"></div>
+</div>
+
+<div id="quizScreen" class="screen">
+<div class="section-header"><div class="section-title">❓ Chapter Quiz</div><button class="back-btn" onclick="showScreen('homeScreen')">Back</button></div>
+<div class="content-box" id="quizBody"></div>
+</div>
+
+<div id="timelineScreen" class="screen">
+<div class="section-header"><div class="section-title">⏳ Renaissance Timeline</div><button class="back-btn" onclick="showScreen('homeScreen')">Back</button></div>
+<div class="content-box" id="timelineBody"></div>
+</div>
+
+<div id="diaryScreen" class="screen">
+<div class="section-header"><div class="section-title">📔 Reflection Notebook</div><button class="back-btn" onclick="showScreen('homeScreen')">Back</button></div>
+<div class="content-box" id="diaryBody"></div>
+</div>
+
+<div id="extendedScreen" class="screen">
+<div class="section-header"><div class="section-title">🧩 Extended Activities</div><button class="back-btn" onclick="showScreen('homeScreen')">Back</button></div>
+<div class="content-box" id="extendedBody"></div>
+</div>
+
+<div id="assessScreen" class="screen">
+<div class="section-header"><div class="section-title">✅ Let's Assess</div><button class="back-btn" onclick="showScreen('homeScreen')">Back</button></div>
+<div class="content-box" id="assessBody"></div>
+</div>
+
+<div id="instructionsScreen" class="screen">
+<div class="section-header"><div class="section-title">ℹ️ Instructions</div><button class="back-btn" onclick="showScreen('homeScreen')">Back</button></div>
+<div class="content-box"><div class="instructions-list">
+<ul>
+<li>Tap the orange sound banner once so lesson audio works inside the mobile / WebView app. All sound — the clear reading voice and every click/correct/wrong effect — is generated inside this page itself (using the app's built-in speech engine and Web Audio API), with no external audio file and no internet connection needed.</li>
+<li>Use <b>Read Lesson</b> to hear each paragraph read aloud clearly, word by word, with live word highlighting.</li>
+<li><b>Key Terms</b> gives quick, exam-ready definitions of important words from the chapter.</li>
+<li><b>Activities &amp; Tasks</b> contains every "Evaluate / Discuss / Identify" question from the textbook, each with a model answer you can reveal after trying it yourself.</li>
+<li><b>Renaissance Masters</b> introduces the painters, sculptors and architects mentioned in the chapter.</li>
+<li>The <b>Match</b> games and <b>Quiz</b> help you revise facts and dates.</li>
+<li>Score, lives and stars are saved only while this page is open.</li>
+</ul>
+</div></div>
+</div>
+</div>
+
+<div class="modal-overlay" id="rewardModal"><div class="reward-card"><div class="reward-icon">🏅</div><h2 class="reward-title">Excellent!</h2><p class="reward-subtitle">You completed this activity successfully.</p><button class="primary-action-btn" onclick="closeRewardModal()">Continue</button></div></div>
+
+<script>
+/* ============ Internal Web Audio sound engine (no external audio files) ============ */
+let audioCtx=null, masterGain=null, audioUnlocked=false, narratorTimer=null, narratorStop=false;
+const state={score:0,lives:5,stars:0,audioEnabled:true,readingAll:false};
+
+function ensureCtx(){
+  if(audioCtx && audioCtx.state!=='closed') return audioCtx;
+  const AC=window.AudioContext||window.webkitAudioContext;
+  if(!AC) return null;
+  audioCtx=new AC();
+  masterGain=audioCtx.createGain();
+  masterGain.gain.value=0.22;
+  masterGain.connect(audioCtx.destination);
+  return audioCtx;
+}
+function unlockAudioEngine(){
+  const ctx=ensureCtx();
+  if(!ctx){alert('This device has no Web Audio support.');return;}
+  const resume=ctx.resume?ctx.resume():Promise.resolve();
+  Promise.resolve(resume).then(()=>{
+    audioUnlocked=true;
+    const b=document.getElementById('soundBanner');
+    if(b){b.classList.add('on');b.classList.remove('show');b.innerText='🔊 Sound is ON — built-in narrator is ready';}
+    playSound('click');
+  }).catch(()=>{});
+  /* Warm up the built-in speech engine with a silent, near-zero-volume utterance so that,
+     inside a WebView/app, the very first real narration plays instantly and clearly. */
+  if('speechSynthesis' in window){
+    try{
+      if(!chosenVoice) chosenVoice=pickBestVoice();
+      const warm=new SpeechSynthesisUtterance(' ');
+      warm.volume=0.01; warm.rate=1;
+      window.speechSynthesis.speak(warm);
+    }catch(e){}
+  }
+}
+function showSoundBannerIfNeeded(){
+  const b=document.getElementById('soundBanner');
+  if(!b) return;
+  if(!audioUnlocked) b.classList.add('show');
+}
+function playTone(freq,dur,type,vol,startAt){
+  const ctx=ensureCtx(); if(!ctx||!state.audioEnabled) return;
+  const t0=(startAt!=null)?startAt:ctx.currentTime;
+  const osc=ctx.createOscillator();
+  const g=ctx.createGain();
+  osc.type=type||'sine';
+  osc.frequency.setValueAtTime(freq,t0);
+  g.gain.setValueAtTime(0.0001,t0);
+  g.gain.exponentialRampToValueAtTime(vol||0.18,t0+0.02);
+  g.gain.exponentialRampToValueAtTime(0.0001,t0+dur);
+  osc.connect(g); g.connect(masterGain||ctx.destination);
+  osc.start(t0); osc.stop(t0+dur+0.02);
+}
+function playNoise(dur,vol,startAt){
+  const ctx=ensureCtx(); if(!ctx||!state.audioEnabled) return;
+  const n=ctx.sampleRate, len=Math.max(1,Math.floor(n*dur));
+  const buf=ctx.createBuffer(1,len,n);
+  const d=buf.getChannelData(0);
+  for(let i=0;i<len;i++) d[i]=(Math.random()*2-1)*Math.pow(1-i/len,0.6);
+  const src=ctx.createBufferSource(); src.buffer=buf;
+  const g=ctx.createGain();
+  const t0=startAt!=null?startAt:ctx.currentTime;
+  g.gain.setValueAtTime(vol||0.08,t0);
+  g.gain.exponentialRampToValueAtTime(0.0001,t0+dur);
+  src.connect(g); g.connect(masterGain||ctx.destination);
+  src.start(t0); src.stop(t0+dur+0.02);
+}
+function playSound(type){
+  if(!state.audioEnabled) return;
+  const ctx=ensureCtx(); if(!ctx) return;
+  if(ctx.state==='suspended') ctx.resume();
+  const now=ctx.currentTime;
+  if(type==='correct'){playTone(523.25,.12,'sine',.22,now);playTone(659.25,.14,'sine',.2,now+.1);playTone(783.99,.22,'sine',.18,now+.2);}
+  else if(type==='wrong'){playTone(220,.18,'sawtooth',.16,now);playTone(165,.22,'sawtooth',.14,now+.12);}
+  else if(type==='click'){playTone(640,.06,'triangle',.12,now);}
+  else if(type==='fanfare'){[523.25,659.25,783.99,1046.5].forEach((f,i)=>playTone(f,.28,'sine',.16,now+i*.11));}
+  else if(type==='pop'){playTone(880,.08,'square',.08,now);}
+}
+const VFORM={a:[760,1180],e:[530,1840],i:[300,2200],o:[570,920],u:[380,800],y:[350,1800]};
+/* Clear built-in narrator: uses the device/app's on-board speech engine (window.speechSynthesis),
+   which runs fully inside the app/WebView with no internet and no external audio file.
+   If that engine is ever unavailable, it automatically falls back to the internal
+   Web Audio tone-narrator so reading never breaks. */
+let currentUtterance=null, chosenVoice=null, voicesReady=false;
+function pickBestVoice(){
+  if(!('speechSynthesis' in window)) return null;
+  const voices=window.speechSynthesis.getVoices()||[];
+  if(!voices.length) return null;
+  voicesReady=true;
+  return voices.find(v=>/en-IN/i.test(v.lang)) ||
+         voices.find(v=>/en-GB/i.test(v.lang)) ||
+         voices.find(v=>/en-US/i.test(v.lang)) ||
+         voices.find(v=>/^en/i.test(v.lang)) ||
+         voices[0];
+}
+if('speechSynthesis' in window){
+  window.speechSynthesis.onvoiceschanged=function(){ chosenVoice=pickBestVoice(); };
+  chosenVoice=pickBestVoice();
+}
+function stopNarrator(){
+  narratorStop=true;
+  if(narratorTimer){clearTimeout(narratorTimer);narratorTimer=null;}
+  if('speechSynthesis' in window){ try{ window.speechSynthesis.cancel(); }catch(e){} }
+  currentUtterance=null;
+  state.readingAll=false;
+  document.querySelectorAll('.story-para.reading').forEach(e=>e.classList.remove('reading'));
+  document.querySelectorAll('.word-hl').forEach(e=>{const t=e.textContent; e.replaceWith(document.createTextNode(t));});
+}
+function speakWordTones(word,when){
+  const ctx=ensureCtx(); if(!ctx||!state.audioEnabled) return 0.25;
+  const w=word.toLowerCase().replace(/[^a-z]/g,'');
+  if(!w) return 0.12;
+  let t=when;
+  for(let i=0;i<w.length;i++){
+    const ch=w[i];
+    const form=VFORM[ch];
+    const dur=form?0.09:0.045;
+    if(form){
+      playTone(form[0],dur,'sine',0.11,t);
+      playTone(form[1],dur,'sine',0.07,t);
+    }else{
+      playNoise(dur*0.7,0.045,t);
+      playTone(180+ch.charCodeAt(0)%80,dur,'triangle',0.04,t);
+    }
+    t+=dur*0.85;
+  }
+  return Math.max(0.16, t-when+0.05);
+}
+function highlightWordAtChar(paraEl, words, charIndex){
+  if(!paraEl) return;
+  let acc=0;
+  for(let i=0;i<words.length;i++){
+    const wlen=words[i].length;
+    if(charIndex<acc+wlen){
+      paraEl.querySelectorAll('.word-hl').forEach(e=>e.classList.remove('word-hl'));
+      const span=paraEl.querySelector('.nw[data-i="'+i+'"]');
+      if(span){ span.classList.add('word-hl'); span.scrollIntoView({block:'nearest',behavior:'smooth'}); }
+      return;
+    }
+    acc+=wlen;
+  }
+}
+function narrateWithToneEngine(text, words, paraEl, onend){
+  const ctx=ensureCtx();
+  if(ctx && ctx.state==='suspended') ctx.resume();
+  let i=0;
+  function step(){
+    if(narratorStop){if(onend)onend(false);return;}
+    while(i<words.length && /^\s+$/.test(words[i])) i++;
+    if(i>=words.length){
+      if(paraEl) paraEl.classList.remove('reading');
+      if(onend)onend(true);
+      return;
+    }
+    const w=words[i];
+    if(paraEl){
+      paraEl.querySelectorAll('.word-hl').forEach(e=>e.classList.remove('word-hl'));
+      const span=paraEl.querySelector('.nw[data-i="'+i+'"]');
+      if(span) span.classList.add('word-hl');
+    }
+    const dur=speakWordTones(w, (ensureCtx()?ensureCtx().currentTime:0));
+    i++;
+    narratorTimer=setTimeout(step, Math.min(420, Math.max(140, dur*1000+40)));
+  }
+  step();
+}
+function narrateText(text, paraEl, onend){
+  stopNarrator();
+  narratorStop=false;
+  if(!audioUnlocked){showSoundBannerIfNeeded(); unlockAudioEngine();}
+  const words=text.split(/(\s+)/).filter(s=>s.length);
+  if(paraEl){
+    paraEl.classList.add('reading');
+    const p=paraEl.querySelector('p');
+    if(p){
+      p.innerHTML=words.map((w,i)=>/\s+/.test(w)?w:`<span class="nw" data-i="${i}">${w}</span>`).join('');
+    }
+  }
+  const canSpeak='speechSynthesis' in window && state.audioEnabled;
+  if(canSpeak){
+    try{
+      window.speechSynthesis.cancel();
+      const utter=new SpeechSynthesisUtterance(text);
+      utter.rate=0.9; utter.pitch=1.0; utter.volume=1.0;
+      utter.lang=(chosenVoice&&chosenVoice.lang)||'en-US';
+      if(!chosenVoice) chosenVoice=pickBestVoice();
+      if(chosenVoice) utter.voice=chosenVoice;
+      utter.onboundary=function(ev){
+        if(narratorStop) return;
+        if(typeof ev.charIndex==='number') highlightWordAtChar(paraEl, words, ev.charIndex);
+      };
+      utter.onend=function(){
+        if(paraEl) paraEl.classList.remove('reading');
+        document.querySelectorAll('.word-hl').forEach(e=>e.classList.remove('word-hl'));
+        currentUtterance=null;
+        if(onend) onend(!narratorStop);
+      };
+      utter.onerror=function(){
+        currentUtterance=null;
+        if(!narratorStop){ narrateWithToneEngine(text, words, paraEl, onend); }
+        else if(onend) onend(false);
+      };
+      currentUtterance=utter;
+      window.speechSynthesis.speak(utter);
+      return;
+    }catch(e){
+      narrateWithToneEngine(text, words, paraEl, onend);
+      return;
+    }
+  }
+  narrateWithToneEngine(text, words, paraEl, onend);
+}
+function speakText(text,onend){ narrateText(text, null, onend); }
+function toggleAudio(){
+  state.audioEnabled=!state.audioEnabled;
+  document.getElementById('btnAudioToggle').innerText=state.audioEnabled?'🔊':'🔇';
+  if(!state.audioEnabled) stopNarrator();
+  else unlockAudioEngine();
+}
+function toggleFullscreen(){
+  if(!document.fullscreenElement){document.documentElement.requestFullscreen().catch(()=>{});}
+  else if(document.exitFullscreen) document.exitFullscreen();
+}
+function printPage(){playSound('click');window.print();}
+function downloadPage(){
+  playSound('click');
+  try{
+    const htmlContent="<!DOCTYPE html>\n"+document.documentElement.outerHTML;
+    const blob=new Blob([htmlContent],{type:'text/html'});
+    const url=URL.createObjectURL(blob);
+    const a=document.createElement('a'); a.href=url; a.download='Humanism_STD10_Social_Science.html';
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(()=>URL.revokeObjectURL(url),2500);
+  }catch(e){alert('Use Print instead.');}
+}
+function updateStatsUI(){
+  document.getElementById('valScore').innerText=state.score;
+  document.getElementById('valLives').innerText=state.lives;
+  document.getElementById('valStars').innerText=state.stars;
+  const pb=document.getElementById('progressBar');
+  if(pb) pb.style.width=Math.min(100,state.score/3)+'%';
+}
+function showRewardModal(){playSound('fanfare');document.getElementById('rewardModal').classList.add('active');}
+function closeRewardModal(){document.getElementById('rewardModal').classList.remove('active');}
+function revealModel(id,btn){
+  const el=document.getElementById(id); if(!el) return;
+  const showing=el.style.display==='block';
+  el.style.display=showing?'none':'block';
+  if(!showing){state.score+=5;updateStatsUI();playSound('correct');if(btn)btn.innerText='🙈 Hide model answer';}
+  else if(btn){btn.innerText='💡 Show model answer';}
+}
+
+/* ============ Screen navigation ============ */
+function showScreen(id){
+  playSound('click');
+  stopNarrator();
+  document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
+  const t=document.getElementById(id); if(t) t.classList.add('active');
+  if(id==='readScreen' && !document.getElementById('readBody').dataset.built) renderRead();
+  if(id==='vocabScreen' && !document.getElementById('vocabGrid').dataset.built) renderVocab();
+  if(id==='activityScreen' && !document.getElementById('activityBody').dataset.built) renderActivities();
+  if(id==='galleryScreen' && !document.getElementById('galleryBody').dataset.built) renderGallery();
+  if(id==='timelineScreen' && !document.getElementById('timelineBody').dataset.built) renderTimeline();
+  if(id==='diaryScreen' && !document.getElementById('diaryBody').dataset.built) renderDiary();
+  if(id==='extendedScreen' && !document.getElementById('extendedBody').dataset.built) renderExtended();
+  if(id==='assessScreen' && !document.getElementById('assessBody').dataset.built) renderAssess();
+  showSoundBannerIfNeeded();
+}
+
+/* ============ Content data (from the STD 10 Social Science I, Unit 1: Humanism) ============ */
+const READ_CONTENT=[
+ "These are the words of Roger Bacon, a scientific philosopher who lived in England in the 13th century: 'To neglect knowledge is to neglect virtue; the intellect lightened by the flame of goodness cannot help but love it. Love is only born of knowledge. Reason is the guide of a right will. It is reason which leads us to salvation.'",
+ "During Roger Bacon's time, the rulers of Europe had denied rationalism. Thinkers who questioned the existing feudalistic power system and its ideas were subjected to cruel persecution and imprisonment. Some of them even lost their lives. But later, situations began to change.",
+ "From the 14th century onwards, a series of changes took place in the social, economic and political spheres of Europe. Along with the influence of the Greco-Roman cultures of ancient Europe, a tendency to move away from medieval ideas gained strength.",
+ "The characteristic features of these changes were: the humanistic perspective (Humanism), growth of urban life, progress of trade, rise of nation states, individual liberty, rationalism, spread of secular values, monetary economy, importance gained by regional languages, and changes in the realms of art and science.",
+ "These changes were particularly evident in Italy, which was part of the ancient Roman civilisation. Historians termed these changes 'Renaissance'. The Renaissance is considered as a period of transformation from medieval feudalism to the modern age. The word 'Renaissance' means 'rebirth' — it denotes the revival of ancient Greco-Roman culture, which began around the 14th century.",
+ "Why did the Renaissance begin in Italy? Cities in Italy were different from the rest of Europe. They were more independent, wealthy and dynamic. Traders in these cities were well aware of banking and insurance, and many had expertise in bookkeeping — the detailed recording of income and expenditure, the first step in accounting.",
+ "The commercialisation that occurred in Europe by the 11th century led to the disintegration of the medieval feudal system and the decline of religious supremacy. This led to the emergence of a new wealthy class. Powerful families like the Medici of Florence, the Sforza and Visconti of Milan, the Farnese of Parma, and the Orsini of Naples demanded a share in political power.",
+ "The Crusades — wars fought between believers of Islam and Christianity over Jerusalem from the 11th to 13th century — facilitated cultural exchange between the East and the West. Italian cities got acquainted with the cultures of the Eastern world, and enormous wealth flowed in through trade with the Islamic Empire and the Byzantine Empire, giving Italian merchants a monopoly over East-West trade in the Mediterranean.",
+ "The Bubonic Plague, or 'Black Death', erupted in the mid-14th century and severely affected Italian cities, claiming thousands of lives and causing a severe shortage of labour. This paved the way for the decline of agriculture-based feudalism and the emergence of a new commercial middle class. When traditional medicine failed against the plague, people began exploring the medical sciences of ancient Greece and Rome. This confrontation with mortality prompted introspection, paving the way for the emergence of humanism.",
+ "The prosperity and political liberty of Italian cities fostered civic sense and self-respect. Interest in Roman law, governance and the Latin language revived, sparking renewed interest in classical languages, literature and antiquity. Rulers realised that commissioning grand buildings and fostering art and literature — rather than waging wars — was a better way to leave a lasting legacy.",
+ "In 1453, the Ottoman Turks conquered Constantinople, capital of the Eastern Roman Empire. Scholars who possessed manuscripts of ancient Greco-Roman works migrated to Italian cities, bringing their manuscripts with them. As a result, research and study spread from universities into libraries, and the convergence of wealth and political freedom created fertile ground for artistic innovation.",
+ "Note: A colonial perspective challenges the conventional, Eurocentric view that the Renaissance originated solely in Europe. Works such as 'Stolen Legacy' by George James and 'Black Athena' by Martin Bernal argue that colonial historians marginalised the contributions of non-European cultures to this period of transformation.",
+ "Human beings at the centre: The Middle Ages were dominated by scholasticism, a philosophy rooted in Christian theology that, though it encouraged knowledge, prioritised the divine and the afterlife. Humanism emerged as a departure from this, emphasising human experience, worldly life and rational inquiry — highlighting human uniqueness, emotions, capabilities and communication skills.",
+ "The Arabs played a significant role in disseminating the ideas of the ancient Greek philosopher Aristotle throughout Europe. While ancient Greco-Roman art depicted Gods, the wealthy and the powerful in splendour, Renaissance art represented human beings in all their naturalness — a shift that became a source of transformation across painting, architecture, literature, politics, history, science and religion.",
+ "Renaissance painting: Painters presented human forms with remarkable accuracy using their knowledge of anatomy, emphasising rationalism and human emotion. Distinctive features included landscapes, the use of colour to show light and depth, realistic depiction of the human body, oil paint, portraits, and the representation of divine figures in idealised human form.",
+ "Giotto first showed the influence of Greco-Roman art, but it was Masaccio whose rounded, lifelike wall paintings of everyday human experience had a profound impact on later artists. Leonardo da Vinci, painter of 'The Last Supper' and 'Mona Lisa', was a versatile genius who scientifically studied the human body and harmonised colour, shadow and light.",
+ "Michelangelo's Sistine Chapel ceiling and 'The Last Judgment' cemented his status as an immortal artist, known for powerful, graceful human forms. Titian and Raphael were other notable painters; Raphael portrayed humans as wise, moderate and dignified, giving equal importance to beauty and ideas.",
+ "Sculpture: Donatello liberated sculpture from the medieval Gothic style. His bronze 'David' shows a youthful figure with weight shifted onto one leg, while 'Gattamelata' depicts a soldier on horseback evoking ancient Roman cavalrymen — a secular hero immortalised in art. Michelangelo's 'Pietà' and his 'David' remain among the most celebrated Renaissance sculptures.",
+ "Architecture: Filippo Brunelleschi set a new style, replacing the lofty towers of Gothic architecture with domes influenced by Greco-Roman classical style, as seen in the Cathedral of Florence. This classical influence is further evident in St. Peter's Basilica, built under Michelangelo and Bramante.",
+ "Renaissance literature: Writers gave importance to individual liberty and secular values, breaking away from medieval scholasticism, and most chose to write in regional languages rather than Latin. Dante wrote 'The Divine Comedy' in the regional language, reflecting human emotion, patriotism and the longing for a unified Italy. Petrarch, though committed to Latin, was a leading exponent of humanism through his sonnets. Boccaccio wrote 'The Decameron'.",
+ "Niccolò Machiavelli's 'The Prince' presented political thought: that a ruler's paramount responsibility is to maintain the authority and security of the state, that individuals are generally self-interested, and that a head of state should remain impartial to specific groups among the subjects — portraying an administrator very different from traditional medieval feudal rulers.",
+ "Women too shaped Italian humanism. Cassandra Fedele, a humanist and writer, emphasised the importance of higher education for women through her writings and speeches, which were printed and popularised by prominent publishing houses. Beyond Italy, the Renaissance influenced writers such as Erasmus (Netherlands), Geoffrey Chaucer and Thomas More (England), Miguel de Cervantes (Spain) and François Rabelais (France).",
+ "Johannes Gutenberg established the first printing press in Europe in the 15th century, using metal, movable type. Printing played a significant role in popularising literature, spreading knowledge and improving literacy during the Renaissance period.",
+ "Renaissance and historiography: World history was classified into the Ancient Period (up to the 5th century CE), the Medieval Period (5th to 15th century) and the Modern Period thereafter — a classification introduced by Italian historians Flavio Biondo and Leonardo Bruni during the Renaissance. Historical writing shifted from the divinely-ordained 'chronicles' of monks and priests towards human-centred explanation, with growing importance given to archaeological evidence such as inscriptions, coins and ancient manuscripts.",
+ "Renaissance and science: Until the 16th century, the geocentric model of Ptolemy — placing Earth at the centre of the universe — remained largely unchallenged. Nicolaus Copernicus, a Polish astronomer and priest, argued that the Sun, not the Earth, was the centre, and that the Earth and other planets revolve around it.",
+ "Galileo Galilei and Johannes Kepler expanded on Copernicus's discoveries. Kepler showed that a planet's speed varies with its distance from the Sun, laying the foundation for Isaac Newton's theory of gravitation at the end of the 17th century. With a telescope he designed, Galileo discovered the satellites of Jupiter and the rings of Saturn, providing strong evidence in support of Copernicus's ideas.",
+ "The Renaissance also advanced medicine, particularly anatomy. The Swiss scientist Paracelsus researched the causes of diseases and possible remedies, while Andreas Vesalius pioneered the scientific study of human anatomy through meticulous dissection of cadavers.",
+ "The Reformation: The Renaissance's influence extended to religion. Satirical works by humanists like Erasmus, along with critiques from John Wycliffe, Jan Hus and Savonarola, laid the groundwork for protest against certain Catholic Church practices — especially the sale of indulgences, by which the Church claimed money could redeem believers of their sins.",
+ "When the Dominican monk Johann Tetzel arrived in Germany to promote indulgences, the priest Martin Luther responded by pasting his 'Ninety-Five Theses' on the doors of Wittenberg Cathedral in 1517 — the pivotal event that began the Protestant Reformation. Luther had written his theses in Latin merely to spark scholarly debate, but an unauthorised translation into German spread it widely, and Luther subsequently severed ties with the Church.",
+ "Universities such as Wittenberg, where Luther taught, and the interests of secular rulers keen to limit the power of the clergy, further encouraged the Reformation. It soon spread beyond Germany: Huldrych Zwingli and John Calvin led it in Switzerland, while in England King Henry VIII led the Reformation, giving rise to the Anglican Church with the monarch as its head — the National Church.",
+ "Counter Reformation: The Catholic Church responded with its own reform movement. The Council (Synod) of Trent banned the sale of indulgences, published a list of forbidden books (The Index), and reinstituted the court of inquisition. 'The Society of Jesus', founded by the Spanish priest Ignatius Loyola, played a prominent part, establishing schools and undertaking missionary work to strengthen Church authority. The Counter Reformation is also known as the Catholic Reformation.",
+ "In essence, the Renaissance marks the evolutionary progress of humanistic ideas rooted in Greco-Roman times, and a continuation of the ancient and medieval ages. At its core lay humanism — a focus on humanity and human needs — which, through trade contacts and cultural exchange, fostered mutual relationships between Europe and other societies."
+];
+
+function renderRead(){
+  const body=document.getElementById('readBody');
+  body.dataset.built='1';
+  body.innerHTML='';
+  const titleWrap=document.createElement('div');
+  titleWrap.className='story-title-wrap';
+  titleWrap.innerHTML='<div class="story-title">🎨 HUMANISM — The Dawn of the Renaissance</div>';
+  body.appendChild(titleWrap);
+  const readAllBtn=document.createElement('button');
+  readAllBtn.className='read-all-btn';
+  readAllBtn.innerText='▶️ Read Whole Lesson Aloud';
+  readAllBtn.onclick=()=>readAll();
+  body.appendChild(readAllBtn);
+  READ_CONTENT.forEach((txt,idx)=>{
+    const p=document.createElement('div');
+    p.className='story-para';
+    p.id='para-'+idx;
+    p.innerHTML=`<p>${txt}</p><button class="mini-play" title="Play paragraph" onclick="playPara(${idx})">🔊</button>`;
+    body.appendChild(p);
+  });
+}
+function playPara(idx){
+  const el=document.getElementById('para-'+idx);
+  narrateText(READ_CONTENT[idx], el, ()=>{});
+}
+function readAll(){
+  state.readingAll=true;
+  let idx=0;
+  function next(){
+    if(!state.readingAll || idx>=READ_CONTENT.length) return;
+    const el=document.getElementById('para-'+idx);
+    if(el) el.scrollIntoView({behavior:'smooth',block:'center'});
+    narrateText(READ_CONTENT[idx], el, (finished)=>{
+      if(finished){ idx++; setTimeout(next,350); }
+    });
+  }
+  next();
+}
+
+/* ============ Glossary ============ */
+const VOCAB=[
+ {emoji:'🏛️',term:'Renaissance',meaning:'"Rebirth" — the revival of ancient Greco-Roman culture that began in Italy around the 14th century, marking the transition from medieval feudalism to the modern age.'},
+ {emoji:'👤',term:'Humanism',meaning:'A human-centred outlook that emphasised human experience, worldly life, rational inquiry, emotion and individual liberty, moving away from purely theological thinking.'},
+ {emoji:'⛪',term:'Scholasticism',meaning:'The dominant medieval philosophy rooted in Christian theology; it encouraged knowledge and research but prioritised the divine and the afterlife.'},
+ {emoji:'☠️',term:'Black Death',meaning:'The Bubonic Plague epidemic that ravaged Europe between 1347 and 1351, spread by fleas carried by rats on merchant ships, causing severe labour shortages.'},
+ {emoji:'⚔️',term:'The Crusades',meaning:'Wars fought between believers of Islam and Christianity over Jerusalem (11th–13th century), which facilitated cultural exchange between East and West.'},
+ {emoji:'📒',term:'Bookkeeping',meaning:'Detailed, daily recording of the income and expenditure of an establishment — the first step in accounting, mastered by Italian merchants.'},
+ {emoji:'🏰',term:'Gothic Style',meaning:'An architectural style that developed in France during the second half of the Middle Ages, marked by pointed arches and lofty towers.'},
+ {emoji:'📜',term:'Chronicles',meaning:'Continuous, chronological records of a kingdom\'s events, traditionally documented by court historians appointed by monarchs.'},
+ {emoji:'🎓',term:'Aristotle',meaning:'An ancient Greek philosopher whose works, translated into Latin and regional languages in the 12th–13th centuries, deeply influenced Renaissance thought.'},
+ {emoji:'📖',term:'The Ninety-Five Theses',meaning:'A list of protests against Church practices (especially the sale of indulgences) that Martin Luther pasted on the doors of Wittenberg Cathedral in 1517, sparking the Reformation.'},
+ {emoji:'💰',term:'Indulgences',meaning:'Payments collected by the Catholic Church, which claimed they could redeem believers of their sins — a practice criticised during the Reformation.'},
+ {emoji:'✝️',term:'Reformation',meaning:'The 16th-century movement, begun by Martin Luther, that protested against Catholic Church practices and led to the rise of Protestant churches.'},
+ {emoji:'⛲',term:'Counter Reformation',meaning:'Also called the Catholic Reformation — the Catholic Church\'s own reform movement, including the Council of Trent and the founding of the Society of Jesus.'},
+ {emoji:'🌍',term:'Geocentric Theory',meaning:'Ptolemy\'s theory that the Earth is the fixed centre of the universe, unchallenged until the 16th century.'},
+ {emoji:'☀️',term:'Heliocentric Theory',meaning:'Copernicus\'s revolutionary theory that the Sun, not the Earth, is the centre, with the Earth and planets revolving around it.'}
+];
+function renderVocab(){
+  const grid=document.getElementById('vocabGrid');
+  grid.dataset.built='1';
+  grid.innerHTML='';
+  VOCAB.forEach((v,i)=>{
+    const c=document.createElement('div');
+    c.className='word-card';
+    c.innerHTML=`<div class="card-emoji">${v.emoji}</div><div class="word-eng">${v.term}</div><div class="word-meaning">${v.meaning}</div><button class="replay-btn" onclick="speakText('${v.term.replace(/'/g,"\\'")}. ${v.meaning.replace(/'/g,"\\'")}')">🔊 Listen</button>`;
+    grid.appendChild(c);
+  });
+}
+
+/* ============ Activities (from the textbook's "discuss / evaluate / identify" boxes) ============ */
+const ACTIVITIES=[
+ {q:'Evaluate the significance of the statement that the Renaissance was a period of transition from the medieval to the modern.',
+  a:'The Renaissance moved Europe away from medieval feudalism, religious supremacy and scholasticism towards individual liberty, secular values, rationalism, monetary economy and human-centred art, literature and science — laying the intellectual and cultural foundations of the modern age.'},
+ {q:'Italian cities were wealthier compared to other European cities. Describe the circumstances that led to this.',
+  a:'Italian cities were more independent, wealthy and dynamic; their traders understood banking, insurance and bookkeeping. Trade links formed during the Crusades with the Islamic and Byzantine Empires, along with monopoly over East–West Mediterranean trade, brought enormous wealth into cities such as Florence, Milan, Venice and Genoa.'},
+ {q:'Discuss the impact brought about by the outbreak of the plague in the 14th century in various fields in Europe.',
+  a:'The Black Death caused a severe shortage of agricultural labour, hastening the decline of feudalism and the rise of a commercial middle class. It pushed people to study the medical sciences of ancient Greece and Rome, and its confrontation with mortality encouraged introspection about worldly life — an important stimulus for the emergence of humanism.'},
+ {q:'Assess the impact of the conquest of Constantinople by the Turks on the intellectual landscape of Italy.',
+  a:'After the Ottoman conquest of Constantinople in 1453, Greek scholars fled to Italian cities carrying manuscripts of ancient Greco-Roman works. This spread research and study from universities into libraries and, combined with Italy\'s wealth and political freedom, created fertile ground for the artistic and intellectual innovation of the Renaissance.'},
+ {q:'How did the emergence of humanism impact the course of world history?',
+  a:'Humanism shifted the focus from theology and the afterlife to human experience, reason and worldly life. It inspired transformative changes in painting, sculpture, architecture, literature, politics, historiography, science and religion — ultimately reshaping European society and contributing to the birth of the modern age.'},
+ {q:'Discuss the features of Renaissance painting and prepare a note.',
+  a:'Renaissance paintings featured realistic landscapes, the use of colour to show light and spatial depth, anatomically accurate depiction of the human body, oil paint, portraits, and divine figures shown in idealised but naturalistic human form — a marked shift from the flat, spiritual style of medieval art.'},
+ {q:'Identify and list the common features of Renaissance painting and sculpture.',
+  a:'Both emphasised realism, anatomical accuracy, human emotion and individuality, and were inspired by Greco-Roman classical style while portraying subjects — even divine or heroic figures — in a naturalistic, worldly manner rather than a purely spiritual one.'},
+ {q:'Examine the influence of humanism as reflected in Shakespeare\'s line: "It is not in the stars to hold our destiny but in ourselves."',
+  a:'This line reflects the humanist belief in human agency and reason over fate or divine predestination — it places responsibility for one\'s destiny in human will and choice, a central humanist idea.'},
+ {q:'Machiavelli\'s perspective about a king is given in the chapter. Discuss the ideas he put forward about monarchy, and examine to what extent humanism is reflected in this.',
+  a:'Machiavelli argued that a ruler\'s foremost duty is to maintain the authority and security of the state, that people are generally self-interested, and that a ruler should act impartially without favouring specific groups. This is a humanist, secular and rational approach to politics — judging governance by its practical, worldly effectiveness rather than by religious or moral doctrine alone.'},
+ {q:'The influence of humanism became the reason for the Reformation — justify this statement.',
+  a:'Humanist scholars like Erasmus used satire and critical, rational inquiry to question Church practices such as the sale of indulgences. This humanist spirit of questioning religious authority, combined with the use of regional languages and printing, created the intellectual climate in which Martin Luther\'s protest and the Reformation could take root.'},
+ {q:'Compare and contrast the Reformation and the Counter Reformation.',
+  a:'The Reformation, begun by Martin Luther in 1517, protested against Catholic practices like indulgences and led to new Protestant churches (Lutheran, Anglican, Calvinist). The Counter Reformation was the Catholic Church\'s own response — it banned indulgences, published the Index of forbidden books, revived the inquisition, and used bodies like the Society of Jesus to strengthen Catholic authority through education and missionary work, rather than creating new churches.'},
+ {q:'Elucidate the role of the Renaissance in making historiography scientific.',
+  a:'Renaissance historians moved away from the medieval idea that history was divinely ordained. They gave importance to human-centred explanations, relied on archaeological evidence such as inscriptions, coins and manuscripts, and applied critical thinking — replacing myths and stories with scientific enquiry, as seen in the work of historians like Machiavelli, Flavio Biondo and Leonardo Bruni.'},
+ {q:'In what ways would writings in regional languages and in prose form become beneficial to society?',
+  a:'Writing in regional languages made literature accessible to ordinary people, not just the Latin-educated clergy and elite. Combined with the printing press, this widened literacy, spread ideas faster, encouraged a sense of shared identity, and helped humanist and Reformation ideas reach a much broader audience.'}
+];
+function renderActivities(){
+  const body=document.getElementById('activityBody');
+  body.dataset.built='1';
+  body.innerHTML='<div class="activity-sub" style="text-align:center">Try to answer each question in your own words first, then tap "Show model answer" to check your understanding.</div>';
+  ACTIVITIES.forEach((item,i)=>{
+    const block=document.createElement('div');
+    block.className='activity-block';
+    block.innerHTML=`<div class="activity-heading">📝 Task ${i+1}</div>
+    <div class="activity-sub">${item.q}</div>
+    <textarea class="diary-area selectable" placeholder="Write your answer here..."></textarea>
+    <div><button class="reveal-model-btn" onclick="revealModel('act-${i}',this)">💡 Show model answer</button></div>
+    <div class="model-answer-box" id="act-${i}">${item.a}</div>`;
+    body.appendChild(block);
+  });
+}
+
+/* ============ Renaissance Masters gallery ============ */
+const MASTERS=[
+ {big:'🎨',name:'Leonardo da Vinci',role:'Painter · "The Last Supper", "Mona Lisa" — studied human anatomy scientifically'},
+ {big:'🖌️',name:'Michelangelo',role:'Painter & Sculptor · Sistine Chapel ceiling, "The Last Judgment", "Pietà", "David"'},
+ {big:'🖼️',name:'Raphael',role:'Painter · Portrayed humans as wise, moderate and dignified'},
+ {big:'🖌️',name:'Titian',role:'Painter of the Venetian Renaissance school'},
+ {big:'🧱',name:'Masaccio',role:'Painter · Rounded, lifelike wall paintings of everyday life'},
+ {big:'⛪',name:'Giotto',role:'Painter · First showed the influence of Greco-Roman art'},
+ {big:'🗿',name:'Donatello',role:'Sculptor · Bronze "David" and "Gattamelata" — liberated sculpture from Gothic style'},
+ {big:'🏛️',name:'Filippo Brunelleschi',role:'Architect · Designed the dome of Florence Cathedral'},
+ {big:'⛲',name:'Bramante',role:'Architect · Worked with Michelangelo on St. Peter\'s Basilica'},
+ {big:'📜',name:'Dante Alighieri',role:'Writer of "The Divine Comedy" in the regional language'},
+ {big:'✒️',name:'Petrarch',role:'Poet · Sonnets addressed to Laura; leading exponent of humanism'},
+ {big:'📖',name:'Boccaccio',role:'Writer of "The Decameron"'},
+ {big:'🏰',name:'Niccolò Machiavelli',role:'Political thinker · Author of "The Prince"'},
+ {big:'👩‍🏫',name:'Cassandra Fedele',role:'Humanist writer who championed higher education for women'},
+ {big:'🔭',name:'Nicolaus Copernicus',role:'Astronomer · Proposed the heliocentric theory'},
+ {big:'🌠',name:'Galileo Galilei',role:'Astronomer · Built a telescope; discovered Jupiter\'s satellites and Saturn\'s rings'},
+ {big:'🪐',name:'Johannes Kepler',role:'Astronomer · Showed planetary speed varies with distance from the Sun'},
+ {big:'🍎',name:'Isaac Newton',role:'Scientist · Formulated the theory of gravitation, late 17th century'},
+ {big:'⚕️',name:'Andreas Vesalius',role:'Pioneered the scientific study of human anatomy'},
+ {big:'🧪',name:'Paracelsus',role:'Swiss scientist who researched causes of disease and remedies'},
+ {big:'📰',name:'Johannes Gutenberg',role:'Established the first movable-type printing press in Europe, 15th century'},
+ {big:'✝️',name:'Martin Luther',role:'Priest whose "Ninety-Five Theses" (1517) began the Reformation'},
+ {big:'🕊️',name:'Ignatius Loyola',role:'Founded "The Society of Jesus", prominent in the Counter Reformation'}
+];
+function renderGallery(){
+  const body=document.getElementById('galleryBody');
+  body.dataset.built='1';
+  const strip=document.createElement('div');
+  strip.className='figure-strip';
+  MASTERS.forEach(m=>{
+    const c=document.createElement('div');
+    c.className='figure-card';
+    c.innerHTML=`<div class="big">${m.big}</div><div class="cap">${m.name}</div><div class="role">${m.role}</div>`;
+    c.onclick=()=>speakText(m.name+'. '+m.role);
+    strip.appendChild(c);
+  });
+  body.appendChild(strip);
+}
+
+/* ============ Match games ============ */
+const MATCH_DATA={
+  families:[
+    {left:'Medici', right:'Florence'},
+    {left:'Sforza', right:'Milan'},
+    {left:'Farnese', right:'Parma'},
+    {left:'Orsini', right:'Naples'},
+    {left:'Visconti', right:'Milan'}
+  ],
+  authors:[
+    {left:'Erasmus — "In Praise of Folly"', right:'Netherlands'},
+    {left:'Geoffrey Chaucer — "Canterbury Tales"', right:'England'},
+    {left:'Thomas More — "Utopia"', right:'England'},
+    {left:'Miguel de Cervantes — "Don Quixote"', right:'Spain'},
+    {left:'François Rabelais — "Gargantua and Pantagruel"', right:'France'}
+  ]
+};
+const MATCH_TITLES={families:'🏛️ Match: Italian Families &amp; Their Cities', authors:'✍️ Match: Author &amp; Country'};
+function shuffle(arr){
+  const a=arr.slice();
+  for(let i=a.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    const t=a[i]; a[i]=a[j]; a[j]=t;
+  }
+  return a;
+}
+function openMatch(key){
+  document.getElementById('matchTitle').innerHTML=MATCH_TITLES[key]||'Match the Pairs';
+  const body=document.getElementById('matchBody');
+  body.innerHTML='';
+  renderMatchWidget(body, MATCH_DATA[key], 'match-'+key);
+  showScreen('matchScreen');
+}
+function renderMatchWidget(container, pairs, matchId){
+  const lefts=pairs.map((p,i)=>({id:String(i),text:p.left,pair:String(i)}));
+  const rights=shuffle(pairs.map((p,i)=>({id:'r'+i,text:p.right,pair:String(i)})));
+  const wrap=document.createElement('div');
+  wrap.className='match-game';
+  wrap.id=matchId;
+  wrap.dataset.selectedLeft='';
+  wrap.dataset.selectedRight='';
+  wrap.innerHTML=`
+    <div class="match-wrap">
+      <div class="match-col" id="${matchId}-left"><div class="match-col-title">Column A</div></div>
+      <div class="match-col" id="${matchId}-right"><div class="match-col-title">Column B</div></div>
+    </div>
+    <div class="match-status" id="${matchId}-status">Tap one item from A, then its pair from B.</div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
+      <button class="check-btn" type="button" data-match-check="${matchId}">✅ Check matches</button>
+      <button class="reveal-model-btn" type="button" data-match-reset="${matchId}">↺ Reset</button>
+    </div>`;
+  container.appendChild(wrap);
+  const leftCol=wrap.querySelector('#'+matchId+'-left');
+  const rightCol=wrap.querySelector('#'+matchId+'-right');
+  lefts.forEach(item=>{
+    const b=document.createElement('button');
+    b.type='button';
+    b.className='match-item left';
+    b.dataset.id=item.id;
+    b.dataset.pair=item.pair;
+    b.textContent=item.text;
+    leftCol.appendChild(b);
+  });
+  rights.forEach(item=>{
+    const b=document.createElement('button');
+    b.type='button';
+    b.className='match-item right';
+    b.dataset.id=item.id;
+    b.dataset.pair=item.pair;
+    b.textContent=item.text;
+    rightCol.appendChild(b);
+  });
+  const colors=['#E1BEE7','#BBDEFB','#FFE0B2','#C8E6C9','#F8BBD0','#B2DFDB','#D1C4E9','#F0F4C3'];
+  wrap.matchState={pairs:{},checked:false,colorIdx:0};
+  wrap.addEventListener('click', function(ev){
+    const item=ev.target.closest('.match-item');
+    const checkBtn=ev.target.closest('[data-match-check]');
+    const resetBtn=ev.target.closest('[data-match-reset]');
+    if(checkBtn){ checkMatchWidget(wrap); return; }
+    if(resetBtn){ resetMatchWidget(wrap, pairs, matchId); return; }
+    if(!item || wrap.matchState.checked) return;
+    if(item.classList.contains('paired')) return;
+    playSound('click');
+    if(item.classList.contains('left')){
+      wrap.querySelectorAll('.match-item.left.selected').forEach(e=>e.classList.remove('selected'));
+      item.classList.add('selected');
+      wrap.dataset.selectedLeft=item.dataset.id;
+    } else {
+      wrap.querySelectorAll('.match-item.right.selected').forEach(e=>e.classList.remove('selected'));
+      item.classList.add('selected');
+      wrap.dataset.selectedRight=item.dataset.id;
+    }
+    const leftId=wrap.dataset.selectedLeft;
+    const rightId=wrap.dataset.selectedRight;
+    if(leftId && rightId){
+      const leftEl=wrap.querySelector('.match-item.left[data-id="'+leftId+'"]');
+      const rightEl=wrap.querySelector('.match-item.right[data-id="'+rightId+'"]');
+      if(leftEl && rightEl){
+        const color=colors[wrap.matchState.colorIdx % colors.length];
+        wrap.matchState.colorIdx++;
+        leftEl.classList.remove('selected');
+        rightEl.classList.remove('selected');
+        leftEl.classList.add('paired');
+        rightEl.classList.add('paired');
+        leftEl.style.background=color;
+        rightEl.style.background=color;
+        wrap.matchState.pairs[leftEl.dataset.pair]=rightEl.dataset.pair;
+      }
+      wrap.dataset.selectedLeft='';
+      wrap.dataset.selectedRight='';
+      const done=Object.keys(wrap.matchState.pairs).length;
+      wrap.querySelector('.match-status').textContent='Paired '+done+' / '+pairs.length+'. Tap Check matches when ready.';
+    }
+  });
+}
+function resetMatchWidget(wrap, pairs, matchId){
+  playSound('click');
+  const parent=wrap.parentNode;
+  wrap.remove();
+  renderMatchWidget(parent, pairs, matchId);
+}
+function checkMatchWidget(wrap){
+  const lefts=[...wrap.querySelectorAll('.match-item.left')];
+  const rights=[...wrap.querySelectorAll('.match-item.right')];
+  const total=lefts.length;
+  const paired=Object.keys(wrap.matchState.pairs).length;
+  if(paired<total){
+    wrap.querySelector('.match-status').textContent='Match all items first ('+paired+' / '+total+').';
+    playSound('wrong');
+    return;
+  }
+  let right=0;
+  lefts.forEach(leftEl=>{
+    const expected=leftEl.dataset.pair;
+    const got=wrap.matchState.pairs[expected];
+    const rightEl=rights.find(r=>r.dataset.pair===got);
+    leftEl.classList.remove('paired','paired-ok','paired-bad');
+    if(rightEl){ rightEl.classList.remove('paired','paired-ok','paired-bad'); }
+    if(got===expected){
+      right++;
+      leftEl.classList.add('paired-ok');
+      leftEl.style.background='';
+      if(rightEl){ rightEl.classList.add('paired-ok'); rightEl.style.background=''; }
+    } else {
+      leftEl.classList.add('paired-bad');
+      leftEl.style.background='';
+      if(rightEl){ rightEl.classList.add('paired-bad'); rightEl.style.background=''; }
+    }
+  });
+  wrap.matchState.checked=true;
+  wrap.querySelector('.match-status').textContent='Score: '+right+' / '+total+(right===total?'  All matched correctly!':'  Red pairs are wrong — tap Reset and try again.');
+  if(right===total){state.score+=20;state.stars++;playSound('fanfare');showRewardModal();}
+  else playSound('wrong');
+  updateStatsUI();
+}
+
+/* ============ Quiz ============ */
+const QUIZ=[
+ {q:'Who wrote the words: "To neglect knowledge is to neglect virtue"?',opts:['Roger Bacon','Martin Luther','Aristotle','Dante'],ans:0},
+ {q:'What does the word "Renaissance" mean?',opts:['Revolution','Rebirth','Reformation','Rebellion'],ans:1},
+ {q:'The Renaissance began in which country?',opts:['France','Germany','Italy','Spain'],ans:2},
+ {q:'The Medici family ruled which Italian city?',opts:['Milan','Florence','Naples','Parma'],ans:1},
+ {q:'The Black Death struck Europe mainly between which years?',opts:['1347–1351','1453–1460','1517–1520','1600–1610'],ans:0},
+ {q:'Constantinople was conquered by the Ottoman Turks in which year?',opts:['1347','1453','1517','1609'],ans:1},
+ {q:'Who painted the "Mona Lisa" and "The Last Supper"?',opts:['Michelangelo','Raphael','Leonardo da Vinci','Titian'],ans:2},
+ {q:'Whose sculptures include the "Pietà" and "David"?',opts:['Donatello','Michelangelo','Brunelleschi','Bramante'],ans:1},
+ {q:'Who designed the famous dome of Florence Cathedral?',opts:['Filippo Brunelleschi','Bramante','Michelangelo','Donatello'],ans:0},
+ {q:'"The Divine Comedy" was written by:',opts:['Petrarch','Boccaccio','Dante','Machiavelli'],ans:2},
+ {q:'"The Prince" — a work on political thought — was written by:',opts:['Erasmus','Niccolò Machiavelli','Thomas More','Chaucer'],ans:1},
+ {q:'Who established the first printing press in Europe?',opts:['Isaac Newton','Johannes Gutenberg','Copernicus','Galileo'],ans:1},
+ {q:'Who proposed that the Sun, not the Earth, is the centre of the universe?',opts:['Ptolemy','Galileo Galilei','Nicolaus Copernicus','Johannes Kepler'],ans:2},
+ {q:'Who pasted the "Ninety-Five Theses" on the doors of Wittenberg Cathedral in 1517?',opts:['Ignatius Loyola','Martin Luther','John Calvin','Erasmus'],ans:1},
+ {q:'The Catholic Church\'s own reform movement is known as:',opts:['The Reformation','The Renaissance','The Counter Reformation','The Enlightenment'],ans:2},
+ {q:'"The Society of Jesus" was founded by:',opts:['Martin Luther','Ignatius Loyola','John Calvin','Henry VIII'],ans:1},
+ {q:'Cassandra Fedele is remembered for championing:',opts:['Naval trade','Higher education for women','The printing press','Gothic architecture'],ans:1},
+ {q:'Who wrote "Utopia"?',opts:['Thomas More','Miguel de Cervantes','François Rabelais','Erasmus'],ans:0}
+];
+let quizState={idx:0,score:0,picked:null};
+function startQuiz(){
+  quizState={idx:0,score:0,picked:null};
+  showScreen('quizScreen');
+  renderQuizQuestion();
+}
+function renderQuizQuestion(){
+  const body=document.getElementById('quizBody');
+  if(quizState.idx>=QUIZ.length){
+    body.innerHTML=`<div class="quiz-score-box">🎉 Quiz complete! Your score: ${quizState.score} / ${QUIZ.length}</div>
+    <div style="text-align:center"><button class="submit-quiz-btn" onclick="startQuiz()">🔁 Retake Quiz</button></div>`;
+    if(quizState.score>=Math.ceil(QUIZ.length*0.6)){state.stars++;state.score+=quizState.score*2;updateStatsUI();showRewardModal();}
+    return;
+  }
+  const item=QUIZ[quizState.idx];
+  body.innerHTML=`<div class="quiz-q">
+    <div class="qtext">Q${quizState.idx+1}. ${item.q}</div>
+    <div class="quiz-opts" id="quizOpts"></div>
+    </div>
+    <div style="text-align:center;margin-top:10px"><button class="submit-quiz-btn" id="quizNextBtn" style="display:none" onclick="nextQuizQuestion()">Next ➡️</button></div>`;
+  const optsWrap=document.getElementById('quizOpts');
+  item.opts.forEach((opt,i)=>{
+    const b=document.createElement('div');
+    b.className='quiz-opt';
+    b.innerText=opt;
+    b.onclick=()=>pickQuizOption(i,b);
+    optsWrap.appendChild(b);
+  });
+}
+function pickQuizOption(i,btn){
+  if(quizState.picked!==null) return;
+  quizState.picked=i;
+  const item=QUIZ[quizState.idx];
+  const opts=document.querySelectorAll('#quizOpts .quiz-opt');
+  opts.forEach((o,idx)=>{
+    if(idx===item.ans) o.classList.add('correct-ans');
+    else if(idx===i) o.classList.add('wrong-ans');
+  });
+  if(i===item.ans){ quizState.score++; playSound('correct'); }
+  else{ playSound('wrong'); }
+  document.getElementById('quizNextBtn').style.display='inline-block';
+}
+function nextQuizQuestion(){
+  quizState.idx++;
+  quizState.picked=null;
+  renderQuizQuestion();
+}
+
+/* ============ Timeline ============ */
+const TIMELINE=[
+ {y:'11th century',t:'Commercialisation in Europe begins to weaken the medieval feudal system and religious supremacy.'},
+ {y:'11th–13th century',t:'The Crusades bring cultural and trade contact between Europe and the Islamic/Byzantine world.'},
+ {y:'13th century',t:'Roger Bacon speaks for rationalism and knowledge in England, facing persecution.'},
+ {y:'1347–1351',t:'The Black Death (Bubonic Plague) devastates Italian cities, weakening feudalism.'},
+ {y:'14th century onwards',t:'The Renaissance begins in Italy — humanism, art, trade and secular values flourish.'},
+ {y:'1453',t:'Ottoman Turks conquer Constantinople; Greek scholars migrate to Italy with ancient manuscripts.'},
+ {y:'15th century',t:'Johannes Gutenberg sets up the first movable-type printing press in Europe.'},
+ {y:'16th century',t:'Copernicus proposes the heliocentric theory, challenging Ptolemy\'s geocentric model.'},
+ {y:'1517',t:'Martin Luther pastes the "Ninety-Five Theses" on Wittenberg Cathedral — the Reformation begins.'},
+ {y:'1609',t:'Galileo Galilei uses his telescope to support the Copernican view of the universe.'},
+ {y:'Council of Trent',t:'The Catholic Church convenes the Council of Trent, launching the Counter Reformation.'},
+ {y:'End of 17th century',t:'Isaac Newton formulates the theory of gravitation, building on Kepler\'s findings.'}
+];
+function renderTimeline(){
+  const body=document.getElementById('timelineBody');
+  body.dataset.built='1';
+  const wrap=document.createElement('div');
+  wrap.className='tl';
+  TIMELINE.forEach(ev=>{
+    const d=document.createElement('div');
+    d.className='tl-item';
+    d.innerHTML=`<b>${ev.y}</b> — ${ev.t}`;
+    wrap.appendChild(d);
+  });
+  body.appendChild(wrap);
+}
+
+/* ============ Diary / Reflection Notebook ============ */
+function renderDiary(){
+  const body=document.getElementById('diaryBody');
+  body.dataset.built='1';
+  body.innerHTML=`
+   <div class="activity-sub">Use this notebook to reflect on what you have learned. Your notes stay only on this page while you are working — remember to copy anything important into your class notebook.</div>
+   <div class="activity-block">
+    <div class="activity-heading">🖋️ If I lived in Renaissance Florence...</div>
+    <textarea class="diary-area selectable" placeholder="Imagine you are a young apprentice to a Renaissance painter or merchant. Write a short diary entry about your day."></textarea>
+   </div>
+   <div class="activity-block">
+    <div class="activity-heading">🖋️ Humanism in my own words</div>
+    <textarea class="diary-area selectable" placeholder="In 3–4 sentences, explain what 'humanism' means to you, using ideas from the chapter."></textarea>
+   </div>
+   <div class="activity-block">
+    <div class="activity-heading">🖋️ Bhakti Movement and the Reformation</div>
+    <textarea class="diary-area selectable" placeholder="Note down similarities and differences between the Bhakti Movement in India and the Reformation in Europe."></textarea>
+   </div>`;
+}
+
+/* ============ Extended activities (from the textbook) ============ */
+function renderExtended(){
+  const body=document.getElementById('extendedBody');
+  body.dataset.built='1';
+  body.innerHTML=`
+  <div class="info-box">Conduct a seminar in class on the topic <b>'Influence of Renaissance on different spheres'</b>. Areas to be considered: Art · Literature · Politics · History · Science · Religion.</div>
+  <div class="note-box">🖼️ Prepare a flip magazine including the contributions of the Renaissance period in art and literature, and exhibit it in the classroom.</div>
+  <div class="note-box">🧪 Organise a poster exhibition on the topic 'Inventions in the field of science in the Renaissance period and the contemporary world.'</div>
+  <div class="note-box">🕉️ The Bhakti Movement in India was a protest like the Reformation in Europe. Discuss the similarities and differences between these two, and prepare a note.</div>
+  <div class="note-box">🗺️ Prepare a digital atlas by marking the important European countries which became the platform for the Renaissance and the Reformation.</div>`;
+}
+
+/* ============ Let's Assess (map + table style tasks) ============ */
+function renderAssess(){
+  const body=document.getElementById('assessBody');
+  body.dataset.built='1';
+  body.innerHTML=`
+  <div class="def-box"><h3>🗺️ Map Task</h3>Refer to a map of medieval Italy and identify the cities of Milan, Venice, Genoa, Bologna, Parma, Pisa, Florence, Rome and Naples. Mark Constantinople on a map of Europe/Asia and discuss its geographical significance for East–West trade.</div>
+  <div class="exp-box"><h3>📊 Fill in the Table — Italian Families &amp; Cities</h3>
+   <table class="data-table">
+   <tr><th>Family</th><th>City</th></tr>
+   <tr><td>Medici</td><td>Florence</td></tr>
+   <tr><td>Sforza</td><td>Milan</td></tr>
+   <tr><td>Farnese</td><td>Parma</td></tr>
+   <tr><td>Orsini</td><td>Naples</td></tr>
+   <tr><td>Visconti</td><td>Milan</td></tr>
+   </table>
+  </div>
+  <div class="exp-box"><h3>📊 Renaissance Writers Beyond Italy</h3>
+   <table class="data-table">
+   <tr><th>Author</th><th>Work</th><th>Country</th></tr>
+   <tr><td>Erasmus</td><td>In Praise of Folly</td><td>Netherlands</td></tr>
+   <tr><td>Geoffrey Chaucer</td><td>Canterbury Tales</td><td>England</td></tr>
+   <tr><td>Thomas More</td><td>Utopia</td><td>England</td></tr>
+   <tr><td>Miguel de Cervantes</td><td>Don Quixote</td><td>Spain</td></tr>
+   <tr><td>François Rabelais</td><td>Gargantua and Pantagruel</td><td>France</td></tr>
+   </table>
+  </div>
+  <div class="activity-block">
+   <div class="activity-heading">🖋️ Short Answer</div>
+   <div class="activity-sub">In your own words, explain why the printing press was important for the spread of Renaissance ideas.</div>
+   <textarea class="diary-area selectable" placeholder="Write your answer..."></textarea>
+   <button class="reveal-model-btn" onclick="revealModel('assess-1',this)">💡 Show model answer</button>
+   <div class="model-answer-box" id="assess-1">The printing press allowed books to be produced quickly and cheaply in large numbers, using movable metal type. This spread knowledge widely, improved literacy, and let humanist, scientific and Reformation ideas reach far beyond universities and monasteries — directly to ordinary readers in their own regional languages.</div>
+  </div>`;
+}
+
+/* Initial boot */
+updateStatsUI();
+</script>
+</body>
+</html>
